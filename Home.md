@@ -7,5 +7,6 @@
 image[1].robot musician
 
 |sl.no|name|rating|
+|-----|-----|-----|
 |1.|dc motor|8|
  
